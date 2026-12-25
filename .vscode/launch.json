@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "调试当前 C++ 实验",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${fileDirname}\\.build\\${fileBasenameNoExtension}.exe",
+            "cwd": "${fileDirname}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "编译当前 C++ 实验以调试"
+        }
+    ]
+}

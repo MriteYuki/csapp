@@ -1,0 +1,24 @@
+{
+    "version": "2.0.0",
+    "options": {
+        "cwd": "${workspaceFolder}",
+        "env": { "CSAPP_SOURCE": "${file}" }
+    },
+    "problemMatcher": "$msCompile",
+    "presentation": { "reveal": "always", "clear": true, "echo": false },
+    "tasks": [
+        {
+            "label": "编译并运行当前 C++ 实验",
+            "type": "process",
+            "command": "cmd.exe",
+            "args": ["/d", "/c", "run.cmd", "--run"],
+            "group": { "kind": "build", "isDefault": true }
+        },
+        {
+            "label": "编译当前 C++ 实验以调试",
+            "type": "process",
+            "command": "cmd.exe",
+            "args": ["/d", "/c", "run.cmd", "--build"]
+        }
+    ]
+}
